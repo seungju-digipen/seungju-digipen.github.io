@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dragonic Tactics — Seungju Song</title>
+<title>Dragonic Tactics · Seungju Song</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
@@ -42,7 +42,7 @@
     <div class="player-info">
       <div>
         <h1>Dragonic Tactics</h1>
-        <div class="role" data-i18n="game.dragonic.role">Game Designer &amp; Artist — CodePistols</div>
+        <div class="role" data-i18n="game.dragonic.role">Game Designer &amp; Artist · CodePistols</div>
         <p data-i18n="game.dragonic.desc">
           A tactical game with maps and characters I designed by hand. Enemy behavior and combat
           decisions were mapped out in <strong>detailed AI flowcharts</strong> before I wrote a line of code.
@@ -66,7 +66,7 @@
         <div class="info-card">
           <h4 data-i18n="game.controls">Controls</h4>
           <ul>
-            <li data-i18n="game.dragonic.control1">Mouse — select, move, and attack (the primary control scheme)</li>
+            <li data-i18n="game.dragonic.control1">Mouse: select, move, and attack (the primary control scheme)</li>
             <li data-i18n="game.dragonic.control2">Menus &amp; settings: WASD / arrow keys to navigate, Enter to confirm (mouse also works)</li>
           </ul>
         </div>
@@ -77,7 +77,7 @@
           </div>
           <div class="loop-why-row">
             <h5 data-i18n="card.label.why">Why</h5>
-            <p data-i18n="card.dragonic.why">I wanted a tactics game where the terrain itself is part of the puzzle &mdash; reshaping the field mid-fight matters as much as your units' stats, so a strong opening position doesn't just stay strong all game.</p>
+            <p data-i18n="card.dragonic.why">I wanted a tactics game where you reshape the terrain mid-fight. Because the field keeps changing, a strong opening position doesn't stay strong all game.</p>
           </div>
         </div>
       </div>
@@ -337,7 +337,7 @@
       </div>
 
       <h4 class="feature-heading" data-i18n="game.dragonic.gallery.spellHeading">Spell &amp; Ability Design</h4>
-      <p class="gallery-caption" data-i18n="game.dragonic.gallery.spellCaption">The numeric design behind every class's kit: 20 spells across Fighter, Cleric, Wizard, Rogue, and the Dragon boss, each built on a <strong>shared slot-level system</strong> &mdash; the same kind of resource each AI flowchart above checks before casting.</p>
+      <p class="gallery-caption" data-i18n="game.dragonic.gallery.spellCaption">The numbers behind every class's kit: 20 spells across Fighter, Cleric, Wizard, Rogue, and the Dragon boss, all built on a <strong>shared slot-level system</strong>. The AI flowcharts above check these same slots before casting.</p>
 
       <div class="cost-table-wrap" style="max-height: 420px; overflow-y: auto;">
         <table class="cost-table spell-table">
@@ -377,8 +377,8 @@
       </div>
 
       <p class="gallery-caption" data-i18n="game.dragonic.gallery.spellUpcastNote">Upcasting means spending a higher-level slot than a spell requires. Whether it's worth it depends on the spell: Fire Bolt gains an extra damage die for every slot level spent on it, but Bloodlust's lifesteal buff is just as strong on its minimum slot as on a much higher one. Every slot spent means choosing between casting now and saving it for something that scales.</p>
-      <p class="gallery-caption" data-i18n="game.dragonic.gallery.spellTerrainNote">Magma Blast and Wall Creation are the spells behind the "reshape terrain mid-battle" system mentioned above &mdash; summoning a lava zone or a wall onto an empty tile. Meteor, the Dragon's board-wipe ultimate, inflicts a turn of Exhaustion on the Dragon itself after casting, giving the strongest hit in the kit its own built-in cooldown.</p>
-      <p class="design-insight" data-i18n="game.dragonic.gallery.designInsight">Every flowchart uses the same resources &mdash; AP, MP, spell slots. A skilled player can predict the opponent's play and prepare for it.</p>
+      <p class="gallery-caption" data-i18n="game.dragonic.gallery.spellTerrainNote">Magma Blast and Wall Creation are the spells behind the terrain-reshaping system mentioned above. They summon a lava zone or a wall onto an empty tile. Meteor, the Dragon's board-wipe ultimate, leaves the Dragon Exhausted for a turn after casting.</p>
+      <p class="design-insight" data-i18n="game.dragonic.gallery.designInsight">Every flowchart spends the same resources: AP, MP, and spell slots. Watching what an opponent has left tells you a lot about their next move.</p>
     </section>
 
     <section class="gallery-section" id="behind-the-scenes">
@@ -390,7 +390,7 @@
 
       <div class="tool-card">
         <h5>BattleOrchestrator.cpp</h5>
-        <p data-i18n="game.dragonic.gallery.battleOrchestratorDesc">The turn loop that actually runs the flowcharts above: every frame it asks the AI system for a decision, executes it, and loops back until the AI ends its turn, handling an animation wait, a "thinking" delay, and an <strong>infinite-loop guard</strong> along the way. (The decision logic itself — what the AI actually picks — was implemented by my teammate Sangyun Lee, based on the flowcharts I designed.)</p>
+        <p data-i18n="game.dragonic.gallery.battleOrchestratorDesc">The turn loop that actually runs the flowcharts above: every frame it asks the AI system for a decision, executes it, and loops back until the AI ends its turn, handling an animation wait, a "thinking" delay, and an <strong>infinite-loop guard</strong> along the way. (The logic that decides what the AI actually picks was implemented by my teammate Sangyun Lee, based on the flowcharts I designed.)</p>
         <div class="code-snippet">
           <div class="code-label">BattleOrchestrator.cpp</div>
           <pre><code>void BattleOrchestrator::HandleAITurn(Character* ai_character, TurnManager* turn_manager, AISystem* ai_system, double dt)
@@ -420,7 +420,7 @@
 
       <div class="tool-card">
         <h5>ActionPoints.cpp</h5>
-        <p data-i18n="game.dragonic.gallery.actionPointsDesc">AP is the resource every flowchart above spends to act &mdash; it's the design lever behind "can I guarantee a kill this turn," and the answer isn't automatically yes. The comment on SetPoints() comes from a bug that lever surfaced: Haste's on-turn-start bonus needs to push AP past the max, or clamping to it silently cancels the bonus the instant it's granted.</p>
+        <p data-i18n="game.dragonic.gallery.actionPointsDesc">AP is the resource every flowchart above spends to act. It's the design lever behind "can I guarantee a kill this turn," and the answer isn't automatically yes. The comment on SetPoints() comes from a bug that lever surfaced: Haste's on-turn-start bonus needs to push AP past the max, or clamping to it silently cancels the bonus the instant it's granted.</p>
         <div class="code-snippet">
           <div class="code-label">ActionPoints.cpp</div>
           <pre><code>void ActionPoints::SetPoints(int new_points)
@@ -435,7 +435,7 @@
       </div>
 
       <h4 class="feature-heading" data-i18n="game.dragonic.gallery.uiHeading">UI System Demo</h4>
-      <p class="gallery-caption" data-i18n="game.dragonic.gallery.uiCaption">A standalone raylib demo I built to prototype the game's UI layout. Every element — slot size, button width, panel height — is sized as <strong>a multiple of one tile unit (64px)</strong>, so the UI always stays grid-aligned with the world. A debug overlay (Tab) reports each element's position and size back in tile units to verify it.</p>
+      <p class="gallery-caption" data-i18n="game.dragonic.gallery.uiCaption">A standalone raylib demo I built to prototype the game's UI layout. Every element (slot size, button width, panel height) is sized as <strong>a multiple of one tile unit (64px)</strong>, so the UI always stays grid-aligned with the world. A debug overlay (Tab) reports each element's position and size back in tile units to verify it.</p>
       <div class="shot-grid">
         <div class="shot-card">
           <img src="../assets/dragonic-gallery/ui-demo.png" alt="Dragonic Tactics UI system demo screenshot" loading="lazy">
@@ -443,7 +443,7 @@
         </div>
         <div class="shot-card">
           <img src="../assets/dragonic-gallery/ui-demo-debug.png" alt="Dragonic Tactics UI system demo with debug overlay showing tile-unit measurements" loading="lazy">
-          <p class="shot-caption" data-i18n="game.dragonic.gallery.uiShotDebug">Debug overlay (Tab) — each box reports its position and size in tile units</p>
+          <p class="shot-caption" data-i18n="game.dragonic.gallery.uiShotDebug">Debug overlay (Tab): each box reports its position and size in tile units</p>
         </div>
       </div>
       <div class="code-snippet">
@@ -575,7 +575,7 @@ colorIndex = 1 - colorIndex;  // Flip the marker color (0-&gt;1, 1-&gt;0)</code>
 
   function zoomAt(clientX, clientY, newScale) {
     if (newScale <= fitScale) {
-      // Floor is the fit-to-view size — snap back to a clean centered fit
+      // Floor is the fit-to-view size; snap back to a clean centered fit
       // instead of leaving it anchored at whatever point was under the cursor.
       fitAndCenter();
       return;

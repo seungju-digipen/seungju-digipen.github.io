@@ -336,8 +336,21 @@ section { padding: 80px 0; }
 /* Projects grid */
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 28px;
+}
+
+/* Featured project: spans 2 of 3 columns, so five cards fill two rows (2+1, 1+1+1) */
+.card--featured {
+  grid-column: span 2;
+}
+
+.card--featured .card-media {
+  aspect-ratio: 2.04 / 1;
+}
+
+.card--featured .card-body h3 {
+  font-size: 1.45rem;
 }
 
 @media (max-width: 980px) {
@@ -346,6 +359,7 @@ section { padding: 80px 0; }
 
 @media (max-width: 640px) {
   .projects-grid { grid-template-columns: 1fr; }
+  .card--featured { grid-column: auto; }
 }
 
 .card {
@@ -1229,4 +1243,16 @@ section { padding: 80px 0; }
 
 @media (max-width: 640px) {
   .lightbox-hint { display: none; }
+}
+
+/* Korean: break lines between words, not inside them */
+html[lang="ko"] body {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+/* Hide intent/insight lines a translation leaves empty */
+.card-intent:empty,
+.design-insight:empty {
+  display: none;
 }

@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Primavis · Seungju Song</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<script src="../i18n.js" defer></script>
+</head>
+<body>
+
+<header class="player-header">
+  <div class="wrap">
+    <a class="back-link" href="../index.html#projects" data-i18n="game.backToPortfolio">&larr; Back to portfolio</a>
+    <div style="display:flex; align-items:center; gap:14px;">
+      <div class="lang-switch" id="lang-switch">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="ko">한국어</button>
+      </div>
+      <a class="btn btn-outline btn-small" href="https://handalhandal.itch.io/primavis" target="_blank" rel="noopener" data-i18n="btn.playOnItch">Play on itch.io ↗</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap player-stage">
+    <div class="stage-frame" style="aspect-ratio: 16 / 9;">
+      <video src="../assets/trailer/primavis-trailer.mp4" poster="../assets/covers/primavis.jpg" controls playsinline preload="metadata" style="width:100%; height:100%; display:block; background:#000;"></video>
+    </div>
+    <p class="fullscreen-hint" data-i18n="game.primavis.stageHint">Trailer above. The browser build is heavy and can stutter on some machines. It plays best opened in its own tab on itch.io.</p>
+
+    <div class="player-info">
+      <div>
+        <h1>Primavis</h1>
+        <div class="role" data-i18n="game.primavis.role">Game Designer &amp; Programmer · thatgamejam #02, 5-person team</div>
+        <p data-i18n="game.primavis.desc">
+          "Spring will come. Until then, don't let her walk alone." A child wakes in a frozen forest and starts walking; you are the small bird that keeps her company until spring arrives. Made in two weeks for <strong>thatgamejam #02</strong>, hosted by thatgamecompany. I designed the core rules and the levels, and programmed alongside one other developer.
+        </p>
+        <a class="btn btn-outline btn-small" href="https://handalhandal.itch.io/primavis" target="_blank" rel="noopener" data-i18n="btn.playOnItch">Play on itch.io ↗</a>
+
+        <h4 class="feature-heading" data-i18n="section.keyFeatures">Key Features</h4>
+        <ul class="feature-list">
+          <li data-i18n="game.primavis.feature1"><strong>A child who walks on her own</strong>: she stops at obstacles; the bird can clear them sooner, but never has to</li>
+          <li data-i18n="game.primavis.feature2"><strong>No tutorial, no failure</strong>: the game reaches its ending even if you do nothing</li>
+          <li data-i18n="game.primavis.feature3"><strong>Cry and listen</strong>: the bird's cry wakes the child and makes hidden animals answer, which is how you find the way through the fog</li>
+          <li data-i18n="game.primavis.feature4"><strong>Seasons that move forward</strong>: each time she sleeps in a sunlit spot, winter pulls back one step</li>
+        </ul>
+
+        <h4 class="feature-heading" data-i18n="section.myRole">My Role</h4>
+        <ul class="feature-list">
+          <li data-i18n="game.primavis.myRole1"><strong>Game design</strong>: the core rules, the Map &amp; Level design document, and every stage layout</li>
+          <li data-i18n="game.primavis.myRole2"><strong>Programming</strong>: the bird, the child's movement and reactions, the stage devices, and web build optimisation</li>
+          <li data-i18n="game.primavis.myRole3"><strong>Easter eggs</strong>: built eight hidden interactions and placed them across the stages</li>
+        </ul>
+      </div>
+      <div class="info-rail">
+        <div class="info-card">
+          <h4 data-i18n="game.controls">Controls</h4>
+          <ul>
+            <li data-i18n="game.primavis.control1">Left click: move the bird, perch, interact</li>
+            <li data-i18n="game.primavis.control2">Hold left click: follow the pointer</li>
+            <li data-i18n="game.primavis.control3">Right click: cry</li>
+            <li data-i18n="game.primavis.control4">Mouse wheel: zoom / flight height</li>
+            <li data-i18n="game.primavis.control5">TAB: discovery journal</li>
+          </ul>
+        </div>
+        <div class="loop-why-box" id="why">
+          <div class="loop-why-row">
+            <h5 data-i18n="card.label.coreLoop">Core Loop</h5>
+            <p data-i18n="card.primavis.coreLoop">The child walks forward by herself and stops when the way is blocked. Every obstacle clears on its own over time; the bird can perch, shelter, or cry to clear it sooner, and the child looks up at the bird when it helps.</p>
+          </div>
+          <div class="loop-why-row">
+            <h5 data-i18n="card.label.why">Why</h5>
+            <p data-i18n="card.primavis.why">Spring comes whether you help or not. The player only decides whether the child walks through winter alone. I wanted helping to feel like keeping someone company, so the game has no way to fail and no text telling you what to do.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="gallery-section" id="gameplay">
+      <h3 class="gallery-title" data-i18n="game.gameplay.title">Gameplay</h3>
+      <div class="shot-grid" style="grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));">
+        <div class="shot-card"><img src="../assets/screenshots/primavis-1.jpg" alt="The bird flying above the child in the winter forest" loading="lazy"></div>
+        <div class="shot-card"><img src="../assets/gameplay-gifs/primavis.gif" alt="Animals answering the bird's cry in the fog maze" loading="lazy"></div>
+        <div class="shot-card"><img src="../assets/screenshots/primavis-3.jpg" alt="The child walking across the snow with the bird" loading="lazy"></div>
+        <div class="shot-card"><img src="../assets/screenshots/primavis-4.jpg" alt="The forest turning to spring" loading="lazy"></div>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="design-process">
+      <h3 class="gallery-title" data-i18n="game.primavis.design.title">Designing a Game You Can't Lose</h3>
+      <p class="gallery-intro" data-i18n="game.primavis.design.intro">Four rules shaped every stage, and one stage was rebuilt twice to teach them without words.</p>
+
+      <div class="tag-list" style="margin-bottom: 30px;">
+        <span class="tag" data-i18n="tag.levelDesign">Level Design</span>
+        <span class="tag" data-i18n="game.primavis.design.tagOnboarding">Wordless Onboarding</span>
+        <span class="tag" data-i18n="game.primavis.design.tagIteration">Iteration</span>
+      </div>
+
+      <div class="stat-callout">
+        <div class="stat-num">~5 min<span data-i18n="game.primavis.design.statHelp">playtime when you help</span></div>
+        <div class="stat-num stat-ko">~8 min<span data-i18n="game.primavis.design.statIdle">playtime when you don't</span></div>
+      </div>
+      <p class="stat-footnote" data-i18n="game.primavis.design.statNote">Design targets from the level design document. Helping changes the pacing, never the outcome.</p>
+
+      <div class="archetype-grid">
+        <div class="archetype-col">
+          <div class="design-card">
+            <h5 data-i18n="game.primavis.design.rule1Title">Spring always comes</h5>
+            <p class="card-effect" data-i18n="game.primavis.design.rule1Effect">Every obstacle clears by itself. While you wait, its signals grow in three steps, each with a visual and a sound.</p>
+            <p class="card-intent" data-i18n="game.primavis.design.rule1Intent">The screen keeps moving while you wait. The object giving the signal is the one you can interact with, so the signal doubles as a hint.</p>
+          </div>
+          <div class="design-card">
+            <h5 data-i18n="game.primavis.design.rule2Title">The reward is a glance</h5>
+            <p class="card-effect" data-i18n="game.primavis.design.rule2Effect">When the bird helps, the child stops and looks up at it. When an obstacle clears on its own, she walks past without looking.</p>
+            <p class="card-intent" data-i18n="game.primavis.design.rule2Intent">There's no score or unlock. The reaction is the same everywhere in the game.</p>
+          </div>
+        </div>
+        <div class="archetype-col">
+          <div class="design-card">
+            <h5 data-i18n="game.primavis.design.rule3Title">One cry, two answers</h5>
+            <p class="card-effect" data-i18n="game.primavis.design.rule3Effect">In the fog maze, the bird's cry makes the animal on the right path answer, and makes the child run to the bird.</p>
+            <p class="card-intent" data-i18n="game.primavis.design.rule3Intent">Without help she still gets through, choosing forks at random. With help, one input both shows the way and brings her along it.</p>
+          </div>
+          <div class="design-card">
+            <h5 data-i18n="game.primavis.design.rule4Title">Wordless teaching</h5>
+            <p class="card-effect" data-i18n="game.primavis.design.rule4Effect">The game has no tutorial text. Each stage has to show its rule before asking the player to use it.</p>
+            <p class="card-intent" data-i18n="game.primavis.design.rule4Intent">This is why Stage 2 was rebuilt twice.</p>
+          </div>
+        </div>
+      </div>
+
+      <h4 class="feature-heading" data-i18n="game.primavis.design.iterHeading">Stage 2, Three Versions</h4>
+      <p class="gallery-caption" data-i18n="game.primavis.design.iterCaption">Stage 3's fog maze asks players to cry and follow the animal that answers. Stage 2 is where they first need to see that rule.</p>
+      <ul class="feature-list" style="margin-bottom: 20px;">
+        <li data-i18n="game.primavis.design.iter1"><strong>v1: The sleeping rabbit family.</strong> Rabbits asleep across a narrow path. Perch on a snow-laden branch to lift it and open a way around, mirroring Stage 1, where perching adds weight to drop a log. The rule was neat, but it had nothing to do with crying.</li>
+        <li data-i18n="game.primavis.design.iter2"><strong>v2: The snowed-in burrow.</strong> Cry so the rabbits inside dig, or peck the snow yourself; both together are fastest. It used the cry, but mixed two answers into one stage.</li>
+        <li data-i18n="game.primavis.design.iter3"><strong>v3: The lost baby rabbit.</strong> First the mother rabbit cries and her young hop home to her. Then one is left behind. When the bird cries near the burrow, the mother answers and it finds its way in.</li>
+      </ul>
+      <p class="design-insight" data-i18n="game.primavis.design.iterInsight">If a left click could clear the burrow, there was no reason to learn the cry, so v3 dropped the snow digging entirely.</p>
+
+      <p class="design-result" data-i18n="game.primavis.design.result">Every one of these decisions is written down in the project's decision log, 40 records in all, each with the alternatives that were dropped and why.</p>
+    </section>
+
+    <section class="gallery-section" id="easter-eggs">
+      <h3 class="gallery-title" data-i18n="game.primavis.eggs.title">Hidden in the Forest</h3>
+      <p class="gallery-intro" data-i18n="game.primavis.eggs.intro">I added these to fill out the game and give players something to do while they wait, because waiting gets boring. I built eight hidden interactions and placed them across the stages; a teammate built the discovery journal that records them.</p>
+
+      <div class="tag-list" style="margin-bottom: 24px;">
+        <span class="tag" data-i18n="game.primavis.eggs.tagDiscovery">Discovery Design</span>
+        <span class="tag" data-i18n="game.primavis.eggs.tagInteraction">Interaction Design</span>
+      </div>
+
+      <div class="cost-table-wrap">
+        <table class="cost-table">
+          <thead>
+            <tr>
+              <th data-i18n="game.primavis.eggs.colStage">Stage</th>
+              <th data-i18n="game.primavis.eggs.colEgg">Easter egg</th>
+              <th data-i18n="game.primavis.eggs.colTrigger">What sets it off</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td data-i18n="game.primavis.eggs.st1">Stage 1</td><td data-i18n="game.primavis.eggs.e2">Ladybugs in the stump</td><td data-i18n="game.primavis.eggs.t2">Peck the stump the old tree left behind</td></tr>
+            <tr><td data-i18n="game.primavis.eggs.st1">Stage 1</td><td data-i18n="game.primavis.eggs.e4">Flower in the snow</td><td data-i18n="game.primavis.eggs.t4">Peck the glowing snow until a flower grows out of it</td></tr>
+            <tr><td data-i18n="game.primavis.eggs.st1">Stage 1</td><td data-i18n="game.primavis.eggs.e3">Snow whirl</td><td data-i18n="game.primavis.eggs.t3">Click a snow pile and the bird circles over it until the snow spins</td></tr>
+            <tr><td data-i18n="game.primavis.eggs.st1">Stage 1</td><td data-i18n="game.primavis.eggs.e5">Icicle xylophone</td><td data-i18n="game.primavis.eggs.t5">Tap the eight icicles on the frozen tree: do, re, mi, fa, sol, la, ti, do</td></tr>
+            <tr><td data-i18n="game.primavis.eggs.st2">Stage 2</td><td data-i18n="game.primavis.eggs.e7">Cornelian cherries</td><td data-i18n="game.primavis.eggs.t7">Eat a cluster of berries and the bird puffs out its chest</td></tr>
+            <tr><td data-i18n="game.primavis.eggs.st3">Stage 3</td><td data-i18n="game.primavis.eggs.e6">Squirrel in the hollow</td><td data-i18n="game.primavis.eggs.t6">Cry near the hollow and a squirrel peeks out to look around</td></tr>
+            <tr><td data-i18n="game.primavis.eggs.st3">Stage 3</td><td data-i18n="game.primavis.eggs.e8">Cliff echo</td><td data-i18n="game.primavis.eggs.t8">Cry anywhere near the cliff edge and the cry comes back twice, softer each time</td></tr>
+            <tr><td data-i18n="game.primavis.eggs.stAny">Any time</td><td data-i18n="game.primavis.eggs.e9">Migrating birds</td><td data-i18n="game.primavis.eggs.t9">Zoom all the way out and hold, and a flock flies past, shadows and all (once per game)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="archetype-grid" style="margin-top: 24px;">
+        <div class="archetype-col">
+          <div class="design-card">
+            <h5 data-i18n="game.primavis.eggs.r1Title">No new controls</h5>
+            <p class="card-effect" data-i18n="game.primavis.eggs.r1Effect">Every egg uses a verb the game already teaches: perch and peck, cry, or zoom.</p>
+            <p class="card-intent" data-i18n="game.primavis.eggs.r1Intent"></p>
+          </div>
+          <div class="design-card">
+            <h5 data-i18n="game.primavis.eggs.r2Title">Photographed when found</h5>
+            <p class="card-effect" data-i18n="game.primavis.eggs.r2Effect">Each egg is recorded in the journal the moment it reveals itself: when the ladybugs crawl out, or when the flower is fully grown.</p>
+            <p class="card-intent" data-i18n="game.primavis.eggs.r2Intent"></p>
+          </div>
+        </div>
+        <div class="archetype-col">
+          <div class="design-card">
+            <h5 data-i18n="game.primavis.eggs.r3Title">Kept clear of the main rule</h5>
+            <p class="card-effect" data-i18n="game.primavis.eggs.r3Effect">The squirrel and the cliff echo also answer a cry, so the squirrel sits before the fog maze begins and the echo only works past its end.</p>
+            <p class="card-intent" data-i18n="game.primavis.eggs.r3Intent">Every answer you hear inside the maze points the way.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="shot-grid" style="grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); margin-top: 24px; cursor: default;">
+        <figure class="shot-card" style="margin:0;">
+          <img src="../assets/screenshots/primavis-egg-birds.jpg" alt="A flock of migrating birds flying over the snowy forest" loading="lazy">
+          <figcaption class="shot-caption" data-i18n="game.primavis.eggs.cap1">Migrating birds, seen only when the camera is pulled all the way out.</figcaption>
+        </figure>
+        <figure class="shot-card" style="margin:0;">
+          <img src="../assets/screenshots/primavis-egg-discovery.jpg" alt="A New Discovery notice after finding an easter egg" loading="lazy">
+          <figcaption class="shot-caption" data-i18n="game.primavis.eggs.cap2">A find is announced with a small "New Discovery" note, then filed in the journal.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </div>
+</main>
+
+</body>
+</html>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Don't Stop the Party — Seungju Song</title>
+<title>Don't Stop the Party · Seungju Song</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
@@ -41,7 +41,7 @@
     <div class="player-info">
       <div>
         <h1>Don't Stop the Party</h1>
-        <div class="role" data-i18n="game.dstp.role">Solo Developer — Game Jam</div>
+        <div class="role" data-i18n="game.dstp.role">Solo Developer · Game Jam</div>
         <p data-i18n="game.dstp.desc">
           A hyper-casual arcade game I designed and built from scratch in a <strong>single week</strong> for the
           university game jam, on a <strong>custom C++ engine</strong> on top of Raylib. Every design call, from
@@ -58,29 +58,29 @@
         </ul>
 
         <h4 class="feature-heading" data-i18n="section.myRole">My Role</h4>
-        <p class="gallery-intro" data-i18n="game.dstp.myRoleIntro">Solo, in one week &mdash; I owned every part of it:</p>
+        <p class="gallery-intro" data-i18n="game.dstp.myRoleIntro">Solo, in one week, I owned every part of it:</p>
         <ul class="feature-list">
-          <li data-i18n="game.dstp.myRole1"><strong>Core loop design</strong> &mdash; movement, enemy spawns, scoring</li>
-          <li data-i18n="game.dstp.myRole2"><strong>Engine programming</strong> &mdash; the custom C++/Raylib engine underneath it</li>
+          <li data-i18n="game.dstp.myRole1"><strong>Core loop design</strong>: movement, enemy spawns, scoring</li>
+          <li data-i18n="game.dstp.myRole2"><strong>Engine programming</strong>: the custom C++/Raylib engine underneath it</li>
           <li data-i18n="game.dstp.myRole3"><strong>Art and sound</strong>, done myself under the deadline</li>
-          <li data-i18n="game.dstp.myRole4"><strong>Pacing, difficulty, and feedback</strong> &mdash; every call was mine to make and live with</li>
+          <li data-i18n="game.dstp.myRole4"><strong>Pacing, difficulty, and feedback</strong>: every call was mine</li>
         </ul>
       </div>
       <div class="info-rail">
         <div class="info-card">
           <h4 data-i18n="game.controls">Controls</h4>
           <ul>
-            <li data-i18n="game.dstp.control1">W / S — navigate menus</li>
-            <li data-i18n="game.dstp.control2">A / D — steer (you always move forward)</li>
-            <li data-i18n="game.dstp.control3">Space (hold) — slow down to aim</li>
-            <li data-i18n="game.dstp.control4">Enter — fire your party popper</li>
-            <li data-i18n="game.dstp.control5">R — restart</li>
+            <li data-i18n="game.dstp.control1">W / S: navigate menus</li>
+            <li data-i18n="game.dstp.control2">A / D: steer (you always move forward)</li>
+            <li data-i18n="game.dstp.control3">Space (hold): slow down to aim</li>
+            <li data-i18n="game.dstp.control4">Enter: fire your party popper</li>
+            <li data-i18n="game.dstp.control5">R: restart</li>
           </ul>
         </div>
         <div class="loop-why-box" id="why">
           <div class="loop-why-row">
             <h5 data-i18n="card.label.coreLoop">Core Loop</h5>
-            <p data-i18n="card.dstp.coreLoop">Fire party poppers at the targets scattered around the map as you glide past &mdash; land the shot and you keep going, miss it once and the run ends right there.</p>
+            <p data-i18n="card.dstp.coreLoop">Fire party poppers at the targets scattered around the map as you glide past. Land the shot and you keep going; miss once and the run ends right there.</p>
           </div>
           <div class="loop-why-row">
             <h5 data-i18n="card.label.why">Why</h5>
@@ -104,7 +104,7 @@
 
     <section class="gallery-section" id="design">
       <h3 class="gallery-title" data-i18n="game.dstp.design.title">Design: Speed Is the Risk Dial</h3>
-      <p class="gallery-intro" data-i18n="game.dstp.design.intro">Every number below is pulled straight from the shipped C++ &mdash; a one-week jam didn't leave time for a separate design doc, so the source <strong>is</strong> the design doc.</p>
+      <p class="gallery-intro" data-i18n="game.dstp.design.intro">A one-week jam left no time for a separate design doc. Every number below comes straight from the shipped C++.</p>
 
       <div class="archetype-grid">
         <div class="archetype-col">
@@ -112,25 +112,25 @@
           <div class="design-card">
             <h5 data-i18n="game.dstp.design.speedTitle">Speed Is the Risk Dial</h5>
             <p class="card-effect" data-i18n="game.dstp.design.speedEffect">Your one movement stat ranges 200&ndash;500: hold Space to brake toward 200, let go to climb toward 500 at 100/s.</p>
-            <p class="card-intent" data-i18n="game.dstp.design.speedIntent">It's also the score multiplier &mdash; braking to aim trades away the bonus you'd get for staying fast.</p>
+            <p class="card-intent" data-i18n="game.dstp.design.speedIntent">The same speed value is also the score multiplier. Slow down to aim and the bonus drops with it.</p>
           </div>
           <div class="design-card">
             <h5 data-i18n="game.dstp.design.patrolTitle">Enemies Patrol, They Don't Hunt</h5>
-            <p class="card-effect" data-i18n="game.dstp.design.patrolEffect">Each of the 50 enemies just shuffles back and forth within 400px of its spawn point &mdash; no chase AI at all.</p>
-            <p class="card-intent" data-i18n="game.dstp.design.patrolIntent">The challenge is reading patrol lines and closing the distance yourself, not reacting to pursuit.</p>
+            <p class="card-effect" data-i18n="game.dstp.design.patrolEffect">Each of the 50 enemies just shuffles back and forth within 400px of its spawn point. There's no chase AI at all.</p>
+            <p class="card-intent" data-i18n="game.dstp.design.patrolIntent"></p>
           </div>
         </div>
         <div class="archetype-col">
           <h5 class="archetype-label" data-i18n="game.dstp.design.riskLabel">The Risk</h5>
           <div class="design-card">
             <h5 data-i18n="game.dstp.design.popperTitle">The Popper Doesn't Travel</h5>
-            <p class="card-effect" data-i18n="game.dstp.design.popperEffect">A throw is a fixed 60px hitbox that lasts 0.3s right where you fired it &mdash; it never actually leaves your position.</p>
-            <p class="card-intent" data-i18n="game.dstp.design.popperIntent">"Aiming" means standing on top of an enemy before you commit.</p>
+            <p class="card-effect" data-i18n="game.dstp.design.popperEffect">A throw is a fixed 60px hitbox that lasts 0.3s right where you fired it. It never leaves your position.</p>
+            <p class="card-intent" data-i18n="game.dstp.design.popperIntent">"Aiming" means standing on top of an enemy before you throw.</p>
           </div>
           <div class="design-card">
             <h5 data-i18n="game.dstp.design.missTitle">One Miss Ends the Run</h5>
-            <p class="card-effect" data-i18n="game.dstp.design.missEffect">If that 0.3-second window closes without a hit, the run is over &mdash; no second popper, no retry.</p>
-            <p class="card-intent" data-i18n="game.dstp.design.missIntent">Every throw carries the jam's "One Time Use" theme all the way into the scoring loop.</p>
+            <p class="card-effect" data-i18n="game.dstp.design.missEffect">If that 0.3-second window closes without a hit, the run is over. No second popper, no retry.</p>
+            <p class="card-intent" data-i18n="game.dstp.design.missIntent"></p>
           </div>
         </div>
       </div>
@@ -151,16 +151,16 @@
           </tbody>
         </table>
       </div>
-      <p class="design-insight" data-i18n="game.dstp.design.insight">Cross the min-speed threshold by a hair and the payout jumps from 500 to 1,200+ &mdash; braking for an easier shot means giving that up.</p>
+      <p class="design-insight" data-i18n="game.dstp.design.insight">Cross the min-speed threshold by a hair and the payout jumps from 500 to 1,200+.</p>
     </section>
 
     <section class="gallery-section" id="behind-the-scenes">
       <h3 class="gallery-title" data-i18n="game.dstp.gallery.title">Behind the Scenes</h3>
-      <p class="gallery-intro" data-i18n="game.dstp.gallery.intro">The two systems behind the design above, straight from the C++ &mdash; <strong>cleaned up here for readability</strong> (named constants, an extracted helper); behavior is unchanged from the shipped jam build.</p>
+      <p class="gallery-intro" data-i18n="game.dstp.gallery.intro">The two systems behind the design above, straight from the C++. They're <strong>cleaned up here for readability</strong> (named constants, an extracted helper, a flattened loop) and behave exactly like the shipped jam build.</p>
 
       <div class="tool-card">
         <h5>Enemy.cpp</h5>
-        <p data-i18n="game.dstp.gallery.enemyDesc">DigiPen's jam rules banned depicting killing, so getting hit doesn't destroy an enemy — it drops them into a <strong>5-second "dancing" state</strong> (spinning in place, tinted red) before they respawn somewhere new on the map.</p>
+        <p data-i18n="game.dstp.gallery.enemyDesc">DigiPen's jam rules banned depicting killing, so getting hit doesn't destroy an enemy. It drops into a <strong>5-second "dancing" state</strong> (spinning in place, tinted red), then respawns somewhere new on the map.</p>
         <div class="code-snippet">
           <div class="code-label"><span>Enemy.cpp</span> <span class="code-label-badge" data-i18n="code.cleanedUp">Cleaned up</span></div>
           <pre><code>// Stun length instead of destroying the enemy (jam rule: no depicting killing)
@@ -194,7 +194,7 @@ else if (state == EnemyState::DANCING)
         <div class="code-snippet">
           <div class="code-label"><span>Game.cpp</span> <span class="code-label-badge" data-i18n="code.cleanedUp">Cleaned up</span></div>
           <pre><code>// Named the magic numbers and pulled the score formula into its own
-// function — same result as the original inline ternary.
+// function; same result as the original inline ternary.
 constexpr int kMissHitScore = 500;    // hit while at/under min speed: the "safe" floor
 constexpr int kHitScoreBase = 1000;   // hit while above min speed: the risk payoff
 constexpr int kSpeedScoreStep = 10;   // +10 score per 10 units of speed above the base
